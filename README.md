@@ -19,10 +19,11 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
   - Validação do fluxo de permissões  
 
 - **Referências:**
-  <details>
-  <summary>📁 PDF_desafio_tecnico </summary>
+ <details>
+  <summary>📁 PDF do desafio técnico</summary>
+  
   [desafio_tecnico_tester_vox.pdf](https://github.com/user-attachments/files/22407348/desafio_tecnico_tester_vox.pdf)
-  </details>
+</details>
 
 ---
 
