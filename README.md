@@ -200,7 +200,7 @@ Todos os cenários de testes devem ser executados com sucesso.
 ## 6. Riscos e Mitigações
 ---
 
-## 7. Relatórios e Registro de Defeitos
+## 7. Registro de Defeitos
 ---
 ## 🐞 Bug Report
 
@@ -214,8 +214,104 @@ Todos os cenários de testes devem ser executados com sucesso.
 - **Resultado Atual:** Portal apresenta mensagem de erro e não autentifica o usuário  
 - **Resultado Esperado:** Usuário deve ser logado  
 - **Severidade:** Crítico  
-- **Evidência:** (screenshot ou link, se houver)  
+- **Evidência:**
+- <img width="628" height="273" alt="Image" src="https://github.com/user-attachments/assets/e5f89171-8279-44dc-abd3-89f79c8c8fa8" />  
 
+ **ID:** BUG-02  
+- **Título:** Erro na descrição do produto Sauce Labs Backpack 
+- **Passos para Reproduzir:**  
+  1. Acessar a tela de login  
+  2. Logar com um usuário válido  
+  3. Analisar a descrição do produto Sauce Labs Backpack   
+- **Resultado Atual:** Portal apresenta uma parte do código na descrição 
+- **Resultado Esperado:** Portal deve apresentar a descrição corretamente  
+- **Severidade:** Crítico  
+- **Evidência:**
+<img width="917" height="404" alt="Image" src="https://github.com/user-attachments/assets/3e348fda-f5e6-4c63-a30b-e8036c95f5fc" />
 
-## 8. Aprovações
+ **ID:** BUG-03  
+- **Título:** Erro na exibição da imagem dos produtos
+- **Passos para Reproduzir:**  
+  1. Acessar a tela de login  
+  2. Logar com o usuário problem_user  
+  3. Analisar as fotos dos produtos Sauce Labs Backpack   
+- **Resultado Atual:** Portal apresenta imagem de um cachorro no lugar dos produtos 
+- **Resultado Esperado:** Portal deve apresentar a imagem dos produtos e não do cachorro  
+- **Severidade:** Crítico  
+- **Evidência:**
+<img width="812" height="398" alt="Image" src="https://github.com/user-attachments/assets/874b0fea-4672-4802-8834-2b371109f7e0" />
+
+**ID:** BUG-04
+- **Título:** Erro no Reset App Store
+- **Passos para Reproduzir:**  
+  1. Acessar a tela de login  
+  2. Adicionar produtos no carrinho 
+  3. Clicar no menu Reset App store  
+- **Resultado Atual:** Portal reseta os itens no carrinho mas o produto continua apresentando o botão remove 
+- **Resultado Esperado:** Portal deve zerar o carrinho e o produto deve voltar a exibir o botão add to cart  
+- **Severidade:** Crítico  
+- **Evidência:**
+- <img width="898" height="439" alt="Image" src="https://github.com/user-attachments/assets/39a0b4f1-b4e6-4b80-b8c4-4f380805d722" />
+
+**ID:** BUG-05
+- **Título:** Sistema finalizando compra com carrinho vazio
+- **Passos para Reproduzir:**  
+  1. Acessar a tela de login  
+  2. Logar com usuário standard_user
+  3. Clicar no ícone de carrinho
+  4. Clicar em checkout
+  5. Preencher os campos First name, last name and Postal
+  6. Clicar em continuar
+  7. Clicar em Finish 
+- **Resultado Atual:** Sistema conclui processo de compras com carrinho vazio
+- **Resultado Esperado:** Sistema nao deve concluir processo de compra sem produto 
+- **Severidade:** Crítico  
+- **Evidência:**
+  <img width="936" height="383" alt="Image" src="https://github.com/user-attachments/assets/9b6b3d12-4c7c-4c63-921c-83966ec973d7" />
+
+  **ID:** BUG-06
+- **Título:** Sistema apresentando o mesmo produto para todos os usuários
+- **Passos para Reproduzir:**  
+  1. Acessar a tela de login  
+  2. Logar com usuário standard_user
+  3. Adicionar itens no carrinho
+  4. Deslogar
+  5. Logar com usuário error_user
+ - **Resultado Atual:** Sistema apresenta o mesmo produto selecionado no carrimho para todos os usuários
+- **Resultado Esperado:** Sistema deve apresentar o produto no carinho apenas o usuário que está efetuando a compra 
+- **Severidade:** Crítico  
+
+- Existem muitos outros bugs no portal, como ícone em posíções erradas, cada usuário apresenta um erro como de exibição de imagens, performance, campos bloqueados impossibitando conclusão da compra e sistema apresentando erro na expiração do tempo. 
+
+## 8. Melhorias
+- **ID:** IMP-01  
+- **Título:** Melhorar a responsividade da tela  
+- **Descrição:**  
+  Quando clica no menu lateral os ícones ficam tapando a visualização dos produtos.  
+- **Proposta de Melhoria:**  
+  Necessário que ao expandir o menu lateral a visualização dos produtos se adegue e que o menu nao sobreponha a visualização dos itens
+
+  - **ID:** IMP-02
+- **Título:** Alterar a ordem do menu lateral 
+- **Descrição:**  
+  Quando clica no menu lateral a opção logout e about nao ficam por ultimo.  
+- **Proposta de Melhoria:**  
+  Necessário alterar a ordem para All items, Reset app state, about e logout
+
+    - **ID:** IMP-03
+- **Título:** Aplicar design think
+- **Descrição:**  
+  Design do portal está fora do padrão dos portais mais modernos.  
+- **Proposta de Melhoria:**  
+  Necessário deixar mais usual e moderno.
+
+    - **ID:** IMP-04
+- **Título:** Não é possível selecionar a quantidade de itens
+- **Descrição:**  
+  Portal nao permite alterar a quantidade de produtos.  
+- **Proposta de Melhoria:**  
+  Necessário aplicar a opção de quantidade e limitações conforme estoque. 
+
+## 9. Aprovações
+- O Plano de Teste deve ser aprovado pelo grupo VOX.
 ---
