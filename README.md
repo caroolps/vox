@@ -4,53 +4,55 @@
 
 ## 📋 Plano de Testes
 
-Este plano de testes descreve os cenários e condições a serem validados no projeto de e-commerce da empresa Sauce Labs garantindo o correto funcionamento e a confiabilidade de suas funcionalidades no fluxo de vendas.
+Este plano de testes descreve os cenários e condições a serem validados no projeto de e-commerce da empresa Sauce Labs, garantindo o correto funcionamento e a confiabilidade de suas funcionalidades no fluxo de vendas.
 
 ---
 
 ## 1. Introdução
 - **Objetivo:**  
-  Garantir que os casos de teste cubram todo o escopo do projeto e verifique se a ferramenta opera de forma eficiente, confiável e sem erros.
+  Garantir que os casos de teste cubram todo o escopo do projeto e verifiquem se a ferramenta opera de forma eficiente, confiável e sem erros.  
+
 - **Escopo:**  
-  - Validação do fluxo de login 
-  - Validação do fluxo de compra
+  - Validação do fluxo de login  
+  - Validação do fluxo de compra  
   - Validação do fluxo de logout  
-  - Validação do fluxo de permissões 
- 
+  - Validação do fluxo de permissões  
+
 - **Referências:**
   <details>
   <summary>📁 PDF_desafio_tecnico </summary>
   [desafio_tecnico_tester_vox.pdf](https://github.com/user-attachments/files/22407348/desafio_tecnico_tester_vox.pdf)
-
+  </details>
 
 ---
 
 ## 2. Estratégia de Testes
 
 - **Tipos de Teste:**
-  - Teste Funcional
-  - Teste Exploratório
+  - Teste funcional  
+  - Teste exploratório  
 
 - **Níveis de Teste:**
-  - Teste de sistema
-  - Teste de aceitação
+  - Teste de sistema  
+  - Teste de aceitação  
   
 - **Ferramentas:**
-  - Navegador web
+  - Navegador web  
   
 - **Ambiente de Teste:**  
-  - Ambiente executando a última versão implantada
-  - Acesso a internet
-  - Navegador
+  - Ambiente executando a última versão implantada  
+  - Acesso à internet  
+  - Navegador compatível  
+
 ---
 
 ## 3. Critérios de Aceitação
 - **Critérios de Aceitação:**  
-Todos os cenários de testes devem ser executados com sucesso.
+  Todos os cenários de teste devem ser executados com sucesso.  
 
+---
 
 ## 4. Plano de Execução dos Testes
-
 - **Cronograma:**  
 - **Responsável:**  
 
@@ -58,260 +60,214 @@ Todos os cenários de testes devem ser executados com sucesso.
 
 ## 5. Casos de Teste
 
-### 01. Caso de Teste: Validação de login
-**Rastreabilidade de Requisitos:**  
-**Objetivo:**  
-
+### 01. Caso de Teste: Validação de Login
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
-|  1     |  Acessar a tela de logon do portal Sauce Labs    |    Sauce Labs deve apresentar a tela de login com os campos "usarnames", "password" e botão "login"               |
-|   2    |    Acessar o portal Sauce Labs e clicar no botão "LOGIN"  |     Sauce Labs deve apresentar os campos "usernames" e "password" em vermelho informando que são campos obrigatórios               |
-| 3 | Imputar valor apenas no campo "usernames" e clicar em login | Sauce Labs deve apresentar sinal de alerta no campo "password" |
-| 4 | Imputar valor apenas no campo "password" e clicar em login  | Sauce Labs deve apresentar sinal de alerta no campo "usernames" |  
-| 5 | Imputar credenciais inválidas nos campos "usernames" e "password", e clicar em login | Sauce Labs não deve efetuar logon e emite mensagem de alerta |
-| 6 | Imputar um "usernames" válido e um "password" inválido e clicar em login| Sauce Labs não deve efetuar logon e emite mensagem de alerta |
-| 7 | Imputar um "usernames" inválido e um "password" válido e clicar em login| Sauce Labs não deve efetuar logon e emite mensagem de alerta|
-| 8 | Imputar credenciais inválidas nos campos "usernames" e "password", e clicar em login| Sauce Labs deve efetuar logon e redirecionar usuário para a página inicial |
+| 1 | Acessar a tela de login do portal Sauce Labs | Sauce Labs deve apresentar os campos "username", "password" e botão "Login". |
+| 2 | Clicar no botão "Login" sem preencher nada | Sauce Labs deve destacar os campos "username" e "password" em vermelho. |
+| 3 | Preencher apenas "username" e clicar em "Login" | Sauce Labs deve exibir alerta de obrigatoriedade no campo "password". |
+| 4 | Preencher apenas "password" e clicar em "Login" | Sauce Labs deve exibir alerta de obrigatoriedade no campo "username". |
+| 5 | Inserir credenciais inválidas e clicar em "Login" | Sauce Labs deve impedir o login e exibir mensagem de erro. |
+| 6 | Inserir "username" válido e "password" inválido | Sauce Labs deve impedir o login e exibir mensagem de erro. |
+| 7 | Inserir "username" inválido e "password" válido | Sauce Labs deve impedir o login e exibir mensagem de erro. |
+| 8 | Inserir credenciais válidas | Sauce Labs deve autenticar e redirecionar para a página inicial. |
 
 ---
 
-### 02. Caso de Teste: Validação de Login com usuários fornecidos
-**Rastreabilidade de Requisitos:**  
-**Objetivo:**  
-
+### 02. Caso de Teste: Validação de Login com Usuários Fornecidos
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
-|  1     |  Acessar a tela de logon do portal Sauce Labs    |    Sauce Labs deve apresentar a tela de login com os campos "usarnames", "password" e botão "login"               |
-| 2 | Imputar as credencias do usuário standard_user e clicar em login | Sauce Labs deve autenticar o usuário e redirecionar para a página inicial|
-| 3 | Imputar as credencias do usuário locked_out_user e clicar em login | Sauce Labs deve autenticar o usuário e redirecionar para a página inicial|
-| 4 | Imputar as credencias do usuário problem_user e clicar em login | Sauce Labs deve autenticar o usuário e redirecionar para a página inicial|
-| 5 | Imputar as credencias do performance_glitch_user e clicar em login | Sauce Labs deve autenticar o usuário e redirecionar para a página inicial|
-| 6 | Imputar as credencias do usuário error_user e clicar em login | Sauce Labs deve autenticar o usuário e redirecionar para a página inicial|
-| 7 | Imputar as credencias do usuário visual_user e clicar em login | Sauce Labs deve autenticar o usuário e redirecionar para a página inicial|
+| 1 | Acessar a tela de login | Sauce Labs deve exibir os campos de autenticação. |
+| 2 | Inserir credenciais do usuário **standard_user** | Sauce Labs deve autenticar e redirecionar para a página inicial. |
+| 3 | Inserir credenciais do usuário **locked_out_user** | Sauce Labs deve exibir mensagem informando que o usuário está bloqueado. |
+| 4 | Inserir credenciais do usuário **problem_user** | Sauce Labs deve autenticar, mas exibir falhas visuais ou funcionais específicas. |
+| 5 | Inserir credenciais do usuário **performance_glitch_user** | Sauce Labs deve autenticar, mas apresentar lentidão perceptível. |
+| 6 | Inserir credenciais do usuário **error_user** | Sauce Labs deve autenticar, porém apresentar erros de interface. |
+| 7 | Inserir credenciais do usuário **visual_user** | Sauce Labs deve autenticar, porém apresentar falhas visuais. |
 
 ---
 
-### 03. Caso de Teste: Validação da Visualização de Produtos
-**Rastreabilidade de Requisitos:**  
-**Objetivo:**  
-
+### 03. Caso de Teste: Visualização de Produtos
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
-|  1     |   Acessar a tela de logon do portal Sauce Labs   |   Sauce Labs deve apresentar a tela de login com os campos "usarnames", "password" e botão "login"                 |
-| 2 | Logar no portal Sauce Labs com todas as credenciais disponíveis | Sauce Labs deve carregar a página Swag Labs com os elementos:<br>- Produto <br>- Descrição <br>- Valor <br>- Botão ADD to cart <br>- Ordenação de listagem de A a Z |
-| 3 | Ordenar os produtos de AZ e ZA | Sauce Labs deve listar os produtos conforme opção de ordenação selecionada|
+| 1 | Logar no portal com qualquer usuário válido | Sauce Labs deve carregar a página Swag Labs com listagem de produtos. |
+| 2 | Verificar elementos da página | Sauce Labs deve exibir: <br>- Produto <br>- Descrição <br>- Valor <br>- Botão "Add to cart" <br>- Ordenação de A-Z |
+| 3 | Ordenar produtos de A-Z e Z-A | Sauce Labs deve listar os produtos conforme opção de ordenação selecionada. |
 
 ---
 
-### 04. Caso de Teste: Validação da seleção do produção
-**Rastreabilidade de Requisitos:**  
-**Objetivo:**  
-
-| Passo | Ação                  | Resultado Esperado |
-|-------|------------------------|--------------------|
-| 1     | Logar no portal Sauce Labs | Sauce Labs deve carregar a página Swag Labs com os elementos:<br>- Produto <br>- Descrição <br>- Valor <br>- Botão ADD to cart <br>- Ordenação de listagem de A a Z |
-| 2 | Selecionar um produto e clicar em no botão "add to cart" | Sauce Labs deve inserir o produto no carinho e atualizar o contador para 1  |
-| 3 | Selecionar o segundo produto e clicar em no botão "add to cart" | Sauce Labs deve inserir o produto no carinho e atualizar o contador para 2 |
-| 4 | Clicar no botão "remove" de um produto selecionado | Sauce Labs deve remover o produto do carinho e atualizar o contador para 1|
-
-
+### 04. Caso de Teste: Seleção de Produtos
+| Passo | Ação | Resultado Esperado |
+|-------|------|--------------------|
+| 1 | Logar no portal | Sauce Labs deve exibir a listagem de produtos. |
+| 2 | Selecionar um produto e clicar em "Add to cart" | Sauce Labs deve adicionar o item ao carrinho e atualizar o contador para 1. |
+| 3 | Selecionar outro produto e clicar em "Add to cart" | Sauce Labs deve adicionar o item ao carrinho e atualizar o contador para 2. |
+| 4 | Clicar em "Remove" em um produto selecionado | Sauce Labs deve remover o item do carrinho e atualizar o contador. |
 
 ---
 
-### 05. Caso de Teste: Validação dos produtos no carrinho
-**Rastreabilidade de Requisitos:**  
-**Objetivo:**  
-
+### 05. Caso de Teste: Validação do Carrinho
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
-|    1   |   Logar no portal Sauce Labs   |     Sauce Labs deve carregar a página Swag Labs com os elementos:<br>- Produto <br>- Descrição <br>- Valor <br>- Botão ADD to cart <br>- Ordenação de listagem de A a Z               |
-| 2 | Adicionar todos os produtos no carrinho | Sauce Labs deve atualizar o ícone com contador para 6 |
-| 3 | Clicar no ícone de carrinho | Sauce Labs deve redirecionar o usuário para a tela confirmação de produtos |
-| 4 | Comparar os valores dos produtos | Sauce Labs deve apresentar o mesmo preço exibido na tela de listagem de produtos|
-| 4 | Comparar a descrição dos produtos | Sauce Labs deve apresentar a mesma descrição exibida na tela de listagem de produtos|
-| 5 | Clicar no botão "remove" de um produto | Sauce Labs deve remover o produto da tela de confirmação de produtos e atualizar o contador no ícone de carrinho |
+| 1 | Logar no portal | Sauce Labs deve carregar a tela inicial com os produtos. |
+| 2 | Adicionar todos os produtos ao carrinho | Sauce Labs deve atualizar o contador do carrinho para 6. |
+| 3 | Clicar no ícone do carrinho | Sauce Labs deve redirecionar para a tela de confirmação de produtos. |
+| 4 | Comparar valores e descrições | Sauce Labs deve manter consistência com a tela de listagem de produtos. |
+| 5 | Remover um produto | Sauce Labs deve atualizar a tela e o contador do carrinho. |
 
 ---
 
-### 06. Caso de Teste: Validação do checkout e confirmação de compras
-**Rastreabilidade de Requisitos:**  
-**Objetivo:**  
-
+### 06. Caso de Teste: Checkout e Confirmação de Compra
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
-|   1    |  Logar no portal Sauce Labs e adicionar produtor no carrinho    | Sauce Labs deve apresentar o ícone de carrinho com contador atualizado   |
-| 2 | Clicar no ícone de carrinho | Sauce Labs deve listar todos os produtos adicionados  |
-| 3 |  Clicar no botão "Checkout" | Sauce Labs deve redirecionar para a tela de confirmação com os campos <br>- Fist name <br>- Last name <br>- Valor <br>- Zip/Postal code <br>- Botão "Cancel" e "Continue"   |
-| 4  | Clicar no botão "Cancel"  | Sauce Labs deve retornar para a tela de produtos no carrinho |
-| 5 | Clicar no botão "checkout"| Sauce Labs deve redirecionar para a tela de confirmação com os campos <br>- Fist name <br>- Last name <br>- Valor <br>- Zip/Postal code <br>- Botão "Cancel" e "Continue" |
-| 6 | Clicar no botão "continue" | Sauce Labs deve apresentar os campos em vermelho indicando obrigatoriedade|
-| 7 | Imputar mais de 255 caracteres nos campos Firts Name, Last Name e Zip/Postal code| Sauce Labs nao deve permitir|
-| 8 | Limpar os campos | Sauce Labs não deve apresentar dados nos campos Firts name, Last name e Zip/Postal code|
-| 9 | Preencher o campo First name e clicar em continue | Sauce Labs deve indicar obrigatoriedade nos campos Last name e Zip/Postal code |
-| 10 |  Preencher o campo Last name e clicar em continue | Sauce Labs deve indicar obrigatoriedade no campo Zip/Postal code |
-| 11 | Preencher o campo Last name e clicar em continue | Sauce Labs deve redirecionar o usuário para tela de pagamento e finalização de compra |
-| 12 | Clicar no ícone de carrinho > checkout > finalizar comprar | Sauce Labs não deve permitir finalizar compra sem ter no minímo um produto no carrinho|
+| 1 | Logar e adicionar produto ao carrinho | Sauce Labs deve exibir o carrinho com contador atualizado. |
+| 2 | Clicar em "Checkout" | Sauce Labs deve exibir tela de confirmação com campos obrigatórios. |
+| 3 | Clicar em "Continue" sem preencher nada | Sauce Labs deve destacar campos obrigatórios em vermelho. |
+| 4 | Preencher campos com mais de 255 caracteres | Sauce Labs deve rejeitar a entrada. |
+| 5 | Preencher apenas "First Name" | Sauce Labs deve solicitar "Last Name" e "Postal Code". |
+| 6 | Preencher apenas "Last Name" | Sauce Labs deve solicitar "Postal Code". |
+| 7 | Preencher todos os campos obrigatórios | Sauce Labs deve prosseguir para a tela de pagamento. |
+| 8 | Finalizar compra com carrinho vazio | Sauce Labs não deve permitir a conclusão. |
 
 ---
 
-### 07. Caso de Teste: Validação dos valores dos produtos no carrinho
-**Rastreabilidade de Requisitos:**  
-**Objetivo:**  
-
+### 07. Caso de Teste: Validação de Valores no Carrinho
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
-|   1    |   Logar no portal Sauce Labs e adicionar produtor no carrinho    |    Sauce Labs deve apresentar o ícone de carrinho com contador atualizado|
-| 2 | Clicar em checkout e continuar | Sauce Labs deve apresentar a tela de pagamento e finalização de compra  |
-| 3 | Analisar a tela de finalização de compra  | Sauce Labs deve apresentar a tela com as colunas <br>- Quantidade <br>- Descrição <br>- Campo Payment Information <br>- Shipping information <br>- Price total <br>- Botão "Cancel" e "Finish" |
-| 4 | Clicar no nome do produto | Sauce Labs deve apresentar o produto com detalhes, descrição e preço|
-| 5 | Clicar em cancel | Sauce Labs deve retornar o usuário para a tela inicial|
-| 6 | Voltar para a tela de pagamento e confirmar preço | Sauce Labs deve apresentar o valor total corretamente conforme preço do produto e taxa|
-| 7 | Adicionar mais produtos no carrinho | Sauce Labs deve apresentar atualizar o valor total corretamente conforme preço do produto e taxa|
-| 8 | Remover produto do carrinho | Sauce Labs deve apresentar atualizar o valor total corretamente conforme preço do produto e taxa|
-| 9 | Clicar em finish | Sauce Labs deve concluir a compra|
-
+| 1 | Logar e adicionar produto | Sauce Labs deve atualizar o carrinho. |
+| 2 | Prosseguir até tela de pagamento | Sauce Labs deve exibir resumo da compra. |
+| 3 | Verificar colunas da tela | Sauce Labs deve apresentar: <br>- Quantidade <br>- Descrição <br>- Payment Info <br>- Shipping Info <br>- Price Total |
+| 4 | Clicar no nome de um produto | Sauce Labs deve exibir detalhes completos do item. |
+| 5 | Cancelar compra | Sauce Labs deve retornar à tela inicial. |
+| 6 | Confirmar preço após adicionar/remover itens | Sauce Labs deve recalcular o valor total corretamente. |
+| 7 | Clicar em "Finish" | Sauce Labs deve concluir a compra. |
 
 ---
 
-### 08. Caso de Teste: Validação do Logout
-**Rastreabilidade de Requisitos:**  
-**Objetivo:**  
-
+### 08. Caso de Teste: Logout
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
-|    1   |  Logar no portal Sauce Labs    |        Sauce Labs deve redirecionar o usuário para a tela inicial            |
-| 2 | Clicar no menu lateral superior esquerdo | Sauce Labs deve apresentar os menus <br>- All items <br>- About <br>- Logout <br>- Shipping information <br>- Reset App State|
-| 3 | Clicar no menu Logout | Sauce Labs deve retornar o usuário para a tela de logon|
-
+| 1 | Logar no portal | Sauce Labs deve carregar a tela inicial. |
+| 2 | Clicar no menu lateral | Sauce Labs deve exibir opções: <br>- All Items <br>- About <br>- Logout <br>- Reset App State |
+| 3 | Selecionar "Logout" | Sauce Labs deve redirecionar o usuário para a tela de login. |
 
 ---
 
-### 09. Caso de Teste: Validação do menu Reset App State
-**Rastreabilidade de Requisitos:**  
-**Objetivo:**  
-
+### 09. Caso de Teste: Reset App State
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
-|   1    |  Logar no portal Sauce Labs e adicionar produtor no carrinho     |     Sauce Labs deve apresentar o ícone de carrinho com contador atualizado               |
-| 2 | Acionar no menu lateral e clicar na opção Reset App | Sauce Labs deve zerar o carrinho e apresentar o botão add to cart nos produtos anteriormente adicionados |
+| 1 | Logar e adicionar produtos ao carrinho | Sauce Labs deve atualizar o contador do carrinho. |
+| 2 | Selecionar "Reset App State" no menu lateral | Sauce Labs deve zerar o carrinho e restaurar botões "Add to cart". |
 
 ---
 
 ## 6. Riscos e Mitigações
+- Possíveis falhas de usabilidade e performance.  
+- Mitigação: execução de testes exploratórios e regressivos adicionais.  
+
 ---
 
-## 7. Registro de Defeitos
+## 7. Registro de Defeitos (Bugs)
+
+### 🐞 BUG-01
+- **Título:** Erro ao logar com usuário bloqueado  
+- **Passos:** Login com **locked_out_user**  
+- **Resultado Atual:** Sauce Labs apresenta mensagem genérica e não autentica.  
+- **Resultado Esperado:** Sauce Labs deve exibir mensagem clara informando bloqueio.  
+- **Severidade:** Crítico  
+<img width="628" height="273" alt="Image" src="https://github.com/user-attachments/assets/e5f89171-8279-44dc-abd3-89f79c8c8fa8" />
+
 ---
-## 🐞 Bug Report
 
-- **ID:** BUG-01  
-- **Título:** Erro ao logar com usuário específico  
-- **Passos para Reproduzir:**  
-  1. Acessar a tela de login  
-  2. Inserir usuário locked_out_user  
-  3. Inserir senha inválida  
-  4. Clicar em "Login"  
-- **Resultado Atual:** Portal apresenta mensagem de erro e não autentifica o usuário  
-- **Resultado Esperado:** Usuário deve ser logado  
+### 🐞 BUG-02
+- **Título:** Descrição incorreta do produto Sauce Labs Backpack  
+- **Passos:** Login e verificar descrição do item  
+- **Resultado Atual:** Sauce Labs exibe código no lugar da descrição.  
+- **Resultado Esperado:** Sauce Labs deve exibir a descrição corretamente.  
 - **Severidade:** Crítico  
-- **Evidência:**
-- <img width="628" height="273" alt="Image" src="https://github.com/user-attachments/assets/e5f89171-8279-44dc-abd3-89f79c8c8fa8" />  
-
- **ID:** BUG-02  
-- **Título:** Erro na descrição do produto Sauce Labs Backpack 
-- **Passos para Reproduzir:**  
-  1. Acessar a tela de login  
-  2. Logar com um usuário válido  
-  3. Analisar a descrição do produto Sauce Labs Backpack   
-- **Resultado Atual:** Portal apresenta uma parte do código na descrição 
-- **Resultado Esperado:** Portal deve apresentar a descrição corretamente  
-- **Severidade:** Crítico  
-- **Evidência:**
 <img width="917" height="404" alt="Image" src="https://github.com/user-attachments/assets/3e348fda-f5e6-4c63-a30b-e8036c95f5fc" />
 
- **ID:** BUG-03  
-- **Título:** Erro na exibição da imagem dos produtos
-- **Passos para Reproduzir:**  
-  1. Acessar a tela de login  
-  2. Logar com o usuário problem_user  
-  3. Analisar as fotos dos produtos Sauce Labs Backpack   
-- **Resultado Atual:** Portal apresenta imagem de um cachorro no lugar dos produtos 
-- **Resultado Esperado:** Portal deve apresentar a imagem dos produtos e não do cachorro  
+---
+
+### 🐞 BUG-03
+- **Título:** Imagem incorreta nos produtos (cachorro exibido)  
+- **Passos:** Login com **problem_user**  
+- **Resultado Atual:** Sauce Labs exibe imagem de cachorro em vez do produto.  
+- **Resultado Esperado:** Sauce Labs deve exibir imagens corretas dos produtos.  
 - **Severidade:** Crítico  
-- **Evidência:**
 <img width="812" height="398" alt="Image" src="https://github.com/user-attachments/assets/874b0fea-4672-4802-8834-2b371109f7e0" />
 
-**ID:** BUG-04
-- **Título:** Erro no Reset App Store
-- **Passos para Reproduzir:**  
-  1. Acessar a tela de login  
-  2. Adicionar produtos no carrinho 
-  3. Clicar no menu Reset App store  
-- **Resultado Atual:** Portal reseta os itens no carrinho mas o produto continua apresentando o botão remove 
-- **Resultado Esperado:** Portal deve zerar o carrinho e o produto deve voltar a exibir o botão add to cart  
-- **Severidade:** Crítico  
-- **Evidência:**
-- <img width="898" height="439" alt="Image" src="https://github.com/user-attachments/assets/39a0b4f1-b4e6-4b80-b8c4-4f380805d722" />
+---
 
-**ID:** BUG-05
-- **Título:** Sistema finalizando compra com carrinho vazio
-- **Passos para Reproduzir:**  
-  1. Acessar a tela de login  
-  2. Logar com usuário standard_user
-  3. Clicar no ícone de carrinho
-  4. Clicar em checkout
-  5. Preencher os campos First name, last name and Postal
-  6. Clicar em continuar
-  7. Clicar em Finish 
-- **Resultado Atual:** Sistema conclui processo de compras com carrinho vazio
-- **Resultado Esperado:** Sistema nao deve concluir processo de compra sem produto 
+### 🐞 BUG-04
+- **Título:** Reset App State não restaura botões  
+- **Passos:** Adicionar produtos e aplicar Reset  
+- **Resultado Atual:** Sauce Labs zera o carrinho mas mantém botão "Remove".  
+- **Resultado Esperado:** Sauce Labs deve zerar o carrinho e restaurar botão "Add to cart".  
 - **Severidade:** Crítico  
-- **Evidência:**
-  <img width="936" height="383" alt="Image" src="https://github.com/user-attachments/assets/9b6b3d12-4c7c-4c63-921c-83966ec973d7" />
+<img width="898" height="439" alt="Image" src="https://github.com/user-attachments/assets/39a0b4f1-b4e6-4b80-b8c4-4f380805d722" />
 
-  **ID:** BUG-06
-- **Título:** Sistema apresentando o mesmo produto para todos os usuários
-- **Passos para Reproduzir:**  
-  1. Acessar a tela de login  
-  2. Logar com usuário standard_user
-  3. Adicionar itens no carrinho
-  4. Deslogar
-  5. Logar com usuário error_user
- - **Resultado Atual:** Sistema apresenta o mesmo produto selecionado no carrimho para todos os usuários
-- **Resultado Esperado:** Sistema deve apresentar o produto no carinho apenas o usuário que está efetuando a compra 
+---
+
+### 🐞 BUG-05
+- **Título:** Conclusão de compra com carrinho vazio  
+- **Passos:** Executar fluxo de checkout sem itens  
+- **Resultado Atual:** Sauce Labs conclui compra sem produtos.  
+- **Resultado Esperado:** Sauce Labs não deve concluir compra sem produtos.  
+- **Severidade:** Crítico  
+<img width="936" height="383" alt="Image" src="https://github.com/user-attachments/assets/9b6b3d12-4c7c-4c63-921c-83966ec973d7" />
+
+---
+
+### 🐞 BUG-06
+- **Título:** Itens persistindo entre usuários  
+- **Passos:** Adicionar itens com um usuário, deslogar e logar com outro  
+- **Resultado Atual:** Sauce Labs exibe itens no carrinho de outro usuário.  
+- **Resultado Esperado:** Sauce Labs deve exibir itens apenas do usuário logado.  
 - **Severidade:** Crítico  
 
-- Existem muitos outros bugs no portal, como ícone em posíções erradas, cada usuário apresenta um erro como de exibição de imagens, performance, campos bloqueados impossibitando conclusão da compra e sistema apresentando erro na expiração do tempo. 
+---
+
+### 📌 Observações Adicionais
+- Existem muitos outros bugs no portal, como:  
+  - Ícones em posições incorretas  
+  - Erros de exibição de imagens diferentes por usuário  
+  - Problemas de performance  
+  - Campos bloqueados que impossibilitam a conclusão da compra  
+  - Erros relacionados à expiração de sessão/tempo  
+
+Esses pontos reforçam a necessidade de testes exploratórios mais profundos e regressivos em diferentes cenários.
+
 
 ## 8. Melhorias
-- **ID:** IMP-01  
-- **Título:** Melhorar a responsividade da tela  
-- **Descrição:**  
-  Quando clica no menu lateral os ícones ficam tapando a visualização dos produtos.  
-- **Proposta de Melhoria:**  
-  Necessário que ao expandir o menu lateral a visualização dos produtos se adegue e que o menu nao sobreponha a visualização dos itens
 
-  - **ID:** IMP-02
-- **Título:** Alterar a ordem do menu lateral 
-- **Descrição:**  
-  Quando clica no menu lateral a opção logout e about nao ficam por ultimo.  
-- **Proposta de Melhoria:**  
-  Necessário alterar a ordem para All items, Reset app state, about e logout
+### 💡 IMP-01
+- **Título:** Melhorar responsividade do menu lateral  
+- **Descrição:** Ícones sobrepõem os produtos quando o menu está expandido.  
+- **Proposta:** Sauce Labs deve ajustar layout para que o menu não sobreponha os itens.  
 
-    - **ID:** IMP-03
-- **Título:** Aplicar design think
-- **Descrição:**  
-  Design do portal está fora do padrão dos portais mais modernos.  
-- **Proposta de Melhoria:**  
-  Necessário deixar mais usual e moderno.
+---
 
-    - **ID:** IMP-04
-- **Título:** Não é possível selecionar a quantidade de itens
-- **Descrição:**  
-  Portal nao permite alterar a quantidade de produtos.  
-- **Proposta de Melhoria:**  
-  Necessário aplicar a opção de quantidade e limitações conforme estoque. 
+### 💡 IMP-02
+- **Título:** Reordenar opções do menu lateral  
+- **Descrição:** Logout e About não aparecem no final da lista.  
+- **Proposta:** Sauce Labs deve exibir ordem: All Items, Reset App State, About, Logout.  
+
+---
+
+### 💡 IMP-03
+- **Título:** Atualizar design da aplicação  
+- **Descrição:** Layout desatualizado e pouco intuitivo.  
+- **Proposta:** Sauce Labs deve aplicar design mais moderno e usual.  
+
+---
+
+### 💡 IMP-04
+- **Título:** Seleção de quantidade de itens  
+- **Descrição:** Não é possível escolher quantidades no carrinho.  
+- **Proposta:** Sauce Labs deve permitir seleção de quantidade limitada ao estoque.  
+
+---
 
 ## 9. Aprovações
-- O Plano de Teste deve ser aprovado pelo grupo VOX.
----
+- O Plano de Testes deve ser aprovado pelo grupo VOX.  
