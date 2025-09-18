@@ -43,7 +43,7 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 - **Ambiente de Teste:**  
   - Ambiente executando a última versão implantada  
   - Acesso à internet  
-  - Navegador compatível  
+  - Navegador Edge  
 
 ---
 
