@@ -36,7 +36,7 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
   - Teste de aceitação
   
 - **Ferramentas:**
-- Portal web
+- Navegador web
   
 - **Ambiente de Teste:**  
   - Ambiente executando a última versão implantada
@@ -46,7 +46,7 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 
 ## 3. Critérios de Aceitação
 - **Critérios de Aceitação:**  
-All test scenarios must be executed successfully.
+Todos os cenários de testes devem ser executados com sucesso.
 
 
 ## 4. Plano de Execução dos Testes
@@ -58,23 +58,36 @@ All test scenarios must be executed successfully.
 
 ## 5. Casos de Teste
 
-### 01. Caso de Teste: Validação de Perfis e Grupos
+### 01. Caso de Teste: Validação de login
 **Rastreabilidade de Requisitos:**  
 **Objetivo:**  
 
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
-|       |      |                    |
+|  1     |  Acessar a tela de logon do portal Sauce Labs    |    Sauce Labs deve apresentar a tela de login com os campos "usarnames", "password" e botão "login"               |
+|   2    |    Acessar o portal Sauce Labs e clicar no botão "LOGIN"  |     Sauce Labs deve apresentar os campos "usernames" e "password" em vermelho informando que são campos obrigatórios               |
+| 3 | Imputar valor apenas no campo "usernames" e clicar em login | Sauce Labs deve apresentar sinal de alerta no campo "password" |
+| 4 | Imputar valor apenas no campo "password" e clicar em login  | Sauce Labs deve apresentar sinal de alerta no campo "usernames" |  
+| 5 | Imputar credenciais inválidas nos campos "usernames" e "password", e clicar em login | Sauce Labs não deve efetuar logon e emite mensagem de alerta |
+| 6 | Imputar um "usernames" válido e um "password" inválido e clicar em login| Sauce Labs não deve efetuar logon e emite mensagem de alerta |
+| 7 | Imputar um "usernames" inválido e um "password" válido e clicar em login| Sauce Labs não deve efetuar logon e emite mensagem de alerta|
+| 8 | Imputar credenciais inválidas nos campos "usernames" e "password", e clicar em login| Sauce Labs deve efetuar logon e redirecionar usuário para a página inicial |
 
 ---
 
-### 02. Caso de Teste: Validação de Login e Aprovação com Windows AD
+### 02. Caso de Teste: Validação de Login com usuários fornecidos
 **Rastreabilidade de Requisitos:**  
 **Objetivo:**  
 
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
-|       |      |                    |
+|  1     |  Acessar a tela de logon do portal Sauce Labs    |    Sauce Labs deve apresentar a tela de login com os campos "usarnames", "password" e botão "login"               |
+| 2 | Imputar as credencias do usuário standard_user e clicar em login | Sauce Labs deve autenticar o usuário e redirecionar para a página inicial|
+| 3 | Imputar as credencias do usuário locked_out_user e clicar em login | Sauce Labs deve autenticar o usuário e redirecionar para a página inicial|
+| 4 | Imputar as credencias do usuário problem_user e clicar em login | Sauce Labs deve autenticar o usuário e redirecionar para a página inicial|
+| 5 | Imputar as credencias do performance_glitch_user e clicar em login | Sauce Labs deve autenticar o usuário e redirecionar para a página inicial|
+| 6 | Imputar as credencias do usuário error_user e clicar em login | Sauce Labs deve autenticar o usuário e redirecionar para a página inicial|
+| 7 | Imputar as credencias do usuário visual_user e clicar em login | Sauce Labs deve autenticar o usuário e redirecionar para a página inicial|
 
 ---
 
