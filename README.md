@@ -50,6 +50,19 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 - **Critérios de Aceitação:**  
   Todos os cenários de teste devem ser executados com sucesso.  
 
+## 3.1 Critérios de Aceitação (Checklist)
+
+- [ ] Sauce Labs deve permitir login apenas com credenciais válidas  
+- [ ] Sauce Labs deve exibir mensagens claras para credenciais inválidas  
+- [ ] Sauce Labs deve carregar a listagem de produtos corretamente após login  
+- [ ] Sauce Labs deve permitir adicionar e remover produtos do carrinho  
+- [ ] Sauce Labs deve manter consistência de valores e descrições no carrinho  
+- [ ] Sauce Labs deve impedir checkout sem produtos no carrinho  
+- [ ] Sauce Labs deve validar corretamente os campos obrigatórios no checkout  
+- [ ] Sauce Labs deve calcular o valor total da compra de acordo com produtos e taxas  
+- [ ] Sauce Labs deve concluir a compra somente após preenchimento correto dos dados  
+- [ ] Sauce Labs deve permitir logout e reset do estado da aplicação sem falhas  
+
 ---
 
 ## 4. Plano de Execução dos Testes
