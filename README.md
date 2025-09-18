@@ -149,12 +149,12 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 **Objetivo:** 
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
-| 1 | Logar no portal Sauce Labs e adicionar produtor no carrinho | Sauce Labs deve apresentar o ícone de carrinho com contador atualizado. | 
+| 1 | Logar no portal e adicionar produtos ao carrinho | Sauce Labs deve apresentar o ícone de carrinho com contador atualizado. | 
 | 2 | Clicar no ícone de carrinho | Sauce Labs deve listar todos os produtos adicionados. | 
 | 3 | Clicar no botão "Checkout" | Sauce Labs deve redirecionar para a tela de confirmação com os campos <br>- Fist name <br>- Last name <br>- Valor <br>- Zip/Postal code <br>- Botão "Cancel" e "Continue". | 
 | 4 | Clicar no botão "Cancel" | Sauce Labs deve retornar para a tela de produtos no carrinho. | 
 | 5 | Clicar no botão "checkout"| Sauce Labs deve redirecionar para a tela de confirmação com os campos <br>- Fist name <br>- Last name <br>- Valor <br>- Zip/Postal code <br>- Botão "Cancel" e "Continue". | 
-| 6 | Clicar no botão "continue" | Sauce Labs deve apresentar os campos em vermelho indicando obrigatoriedade.| 
+| 6 | Clicar no botão Ccontinue" | Sauce Labs deve apresentar os campos em vermelho indicando obrigatoriedade.| 
 | 7 | Imputar mais de 255 caracteres nos campos Firts Name, Last Name e Zip/Postal code| Sauce Labs nao deve permitir.| 
 | 8 | Limpar os campos | Sauce Labs não deve apresentar dados nos campos Firts name, Last name e Zip/Postal code.| 
 | 9 | Preencher o campo First name e clicar em continue | Sauce Labs deve indicar obrigatoriedade nos campos Last name e Zip/Postal code. | 
