@@ -240,6 +240,7 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 - **Passos:**
   - Logar com **problem_user**
   - Logar com **standard_user**
+  - Logar com **visual_user**
   - Comparar imagens e preços
 - **Resultado Atual:** Sauce Labs exibe imagem de cachorro em vez do produto e os preços divergem.  
 - **Resultado Esperado:** Sauce Labs deve exibir imagens corretas dos produtos com preços iguais para todos os usuários.  
