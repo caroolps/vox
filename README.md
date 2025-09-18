@@ -110,8 +110,11 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 ---
 
 ### 03. Caso de Teste: Visualização de Produtos
-**Requirement Traceability:** 
-**Objective:**
+
+**Rastreabilidade do requisito:**  
+**Objetivo:** 
+
+
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
 | 1 | Logar no portal com qualquer usuário válido | Sauce Labs deve carregar a página Swag Labs com listagem de produtos. |
