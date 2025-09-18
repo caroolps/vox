@@ -67,8 +67,8 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 ---
 
 ## 4. Plano de Execução dos Testes
-- **Cronograma:**  
-- **Responsável:**  
+- **Cronograma:**  Em aberto
+- **Responsável:**  Caroline Sousa
 
 ---
 
@@ -76,7 +76,7 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 
 ### 01. Caso de Teste: Validação de Login
 
-**Rastreabilidade do requisito:**   
+**Rastreabilidade do requisito:**  
 **Objetivo:** 
 
 
