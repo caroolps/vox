@@ -99,11 +99,12 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 |-------|------|--------------------|
 | 1 | Acessar a tela de login | Sauce Labs deve exibir os campos de autenticação. |
 | 2 | Inserir credenciais do usuário **standard_user** | Sauce Labs deve autenticar e redirecionar para a página inicial. |
-| 3 | Inserir credenciais do usuário **locked_out_user** | Sauce Labs deve exibir mensagem informando que o usuário está bloqueado. |
-| 4 | Inserir credenciais do usuário **problem_user** | Sauce Labs deve autenticar, mas exibir falhas visuais ou funcionais específicas. |
-| 5 | Inserir credenciais do usuário **performance_glitch_user** | Sauce Labs deve autenticar, mas apresentar lentidão perceptível. |
-| 6 | Inserir credenciais do usuário **error_user** | Sauce Labs deve autenticar, porém apresentar erros de interface. |
-| 7 | Inserir credenciais do usuário **visual_user** | Sauce Labs deve autenticar, porém apresentar falhas visuais. |
+| 3 | Inserir credenciais do usuário **locked_out_user** | Sauce Labs deve autenticar e redirecionar para a página inicial. |
+| 4 | Inserir credenciais do usuário **problem_user** | Sauce Labs deve autenticar e redirecionar para a página inicial. |
+| 5 | Inserir credenciais do usuário **performance_glitch_user** | Sauce Labs deve autenticar e redirecionar para a página inicial. |
+| 6 | Inserir credenciais do usuário **error_user** | Sauce Labs deve autenticar e redirecionar para a página inicial. |
+| 7 | Inserir credenciais do usuário **visual_user** |Sauce Labs deve autenticar e redirecionar para a página inicial. |
+| 8 | Bloquear um usuário e logar no portal | Sauce Labs não deve autenticar o usuário e deve informar que está bloqueado |
 
 ---
 
