@@ -17,24 +17,37 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
   - Validação do fluxo de logout  
   - Validação do fluxo de permissões 
  
-- **Referências:**  
-[desafio_tecnico_tester_vox.pdf](https://github.com/user-attachments/files/22407348/desafio_tecnico_tester_vox.pdf)
+- **Referências:**
+  <details>
+  <summary>📁 PDF_desafio_tecnico </summary>
+  [desafio_tecnico_tester_vox.pdf](https://github.com/user-attachments/files/22407348/desafio_tecnico_tester_vox.pdf)
+
 
 ---
 
 ## 2. Estratégia de Testes
 
-- **Tipos de Teste:**  
-- **Níveis de Teste:**  
-- **Ferramentas:**  
-- **Ambiente de Teste:**  
+- **Tipos de Teste:**
+  - Teste Funcional
+  - Teste Exploratório
 
+- **Níveis de Teste:**
+  - Teste de sistema
+  - Teste de aceitação
+  
+- **Ferramentas:**
+- Portal web
+  
+- **Ambiente de Teste:**  
+  - Ambiente executando a última versão implantada
+  - Acesso a internet
+  - Navegador
 ---
 
 ## 3. Critérios de Aceitação
 - **Critérios de Aceitação:**  
+All test scenarios must be executed successfully.
 
----
 
 ## 4. Plano de Execução dos Testes
 
