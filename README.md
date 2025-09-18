@@ -205,7 +205,8 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 
 ### 🐞 BUG-01
 - **Título:** Erro ao logar com usuário bloqueado  
-- **Passos:** Login com **locked_out_user**  
+- **Passos:**
+  - Logar com **locked_out_user**  
 - **Resultado Atual:** Sauce Labs apresenta mensagem genérica e não autentica.  
 - **Resultado Esperado:** Sauce Labs deve exibir mensagem clara informando bloqueio.  
 - **Severidade:** Crítico  
@@ -215,7 +216,9 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 
 ### 🐞 BUG-02
 - **Título:** Descrição incorreta do produto Sauce Labs Backpack  
-- **Passos:** Login e verificar descrição do item  
+- **Passos:**
+  - Logar no portal
+  - Verificar descrição do item  
 - **Resultado Atual:** Sauce Labs exibe código no lugar da descrição.  
 - **Resultado Esperado:** Sauce Labs deve exibir a descrição corretamente.  
 - **Severidade:** Crítico  
@@ -225,7 +228,8 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 
 ### 🐞 BUG-03
 - **Título:** Imagem incorreta nos produtos (cachorro exibido)  
-- **Passos:** Login com **problem_user**  
+- **Passos:**
+  - Logar com **problem_user**  
 - **Resultado Atual:** Sauce Labs exibe imagem de cachorro em vez do produto.  
 - **Resultado Esperado:** Sauce Labs deve exibir imagens corretas dos produtos.  
 - **Severidade:** Crítico  
@@ -235,7 +239,10 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 
 ### 🐞 BUG-04
 - **Título:** Reset App State não restaura botões  
-- **Passos:** Adicionar produtos e aplicar Reset  
+- **Passos:**
+  - Logar no portal
+  -  Adicionar produtos no carrinho
+  -  Clicar no menu Reset App State  
 - **Resultado Atual:** Sauce Labs zera o carrinho mas mantém botão "Remove".  
 - **Resultado Esperado:** Sauce Labs deve zerar o carrinho e restaurar botão "Add to cart".  
 - **Severidade:** Crítico  
@@ -245,7 +252,12 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 
 ### 🐞 BUG-05
 - **Título:** Conclusão de compra com carrinho vazio  
-- **Passos:** Executar fluxo de checkout sem itens  
+- **Passos:**
+  - Logar no portal
+  - Clicar no carrinho
+  - Clicar no botão "checkout"
+  - Preencher os campos de informações
+  - Clicar no botão "finish"  
 - **Resultado Atual:** Sauce Labs conclui compra sem produtos.  
 - **Resultado Esperado:** Sauce Labs não deve concluir compra sem produtos.  
 - **Severidade:** Crítico  
@@ -255,7 +267,11 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 
 ### 🐞 BUG-06
 - **Título:** Itens persistindo entre usuários  
-- **Passos:** Adicionar itens com um usuário, deslogar e logar com outro  
+- **Passos:**
+  - Logar no portal
+  - Adicionar itens no carrinho
+  - Deslogar
+  - Logar com outro usuário
 - **Resultado Atual:** Sauce Labs exibe itens no carrinho de outro usuário.  
 - **Resultado Esperado:** Sauce Labs deve exibir itens apenas do usuário logado.  
 - **Severidade:** Crítico  
