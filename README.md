@@ -1,6 +1,6 @@
 ## 📚 Seções
 - [PLANO DE TESTE](https://github.com/caroolps/vox)  
-- [TESTE BANCO DE DADOS](https://github.com/caroolps/vox_bd/blob/main/README.md)  
+- [TESTE BANCO DE DADOS](https://github.com/caroolps/vox_bd)  
 
 ## 📋 Plano de Testes
 
