@@ -204,13 +204,15 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 ## 7. Registro de Defeitos (Bugs)
 
 ### 🐞 BUG-01
-- **Título:** Erro ao logar com usuário bloqueado  
+- **Título:** Erro ao expirar sessão  
 - **Passos:**
-  - Logar com **locked_out_user**  
-- **Resultado Atual:** Sauce Labs apresenta mensagem genérica e não autentica.  
-- **Resultado Esperado:** Sauce Labs deve exibir mensagem clara informando bloqueio.  
+  - Logar com o usuário **locked_out_user**
+  - Adicionar produtos no carrinho
+  - Aguardar por 30 minutos
+- **Resultado Atual:** Sauce Labs desloga usuário e apresenta mensagem de erro.  
+- **Resultado Esperado:** Sauce Labs não deve apresentar mensagem de erro ao encerrar sessão.  
 - **Severidade:** Crítico  
-<img width="628" height="273" alt="Image" src="https://github.com/user-attachments/assets/e5f89171-8279-44dc-abd3-89f79c8c8fa8" />
+<img width="645" height="450" alt="Image" src="https://github.com/user-attachments/assets/3b575d28-99d1-482a-bd8a-34a083fee583" />
 
 ---
 
@@ -227,11 +229,13 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 ---
 
 ### 🐞 BUG-03
-- **Título:** Imagem incorreta nos produtos (cachorro exibido)  
+- **Título:** Imagem e preço divergentes nos produtos
 - **Passos:**
-  - Logar com **problem_user**  
-- **Resultado Atual:** Sauce Labs exibe imagem de cachorro em vez do produto.  
-- **Resultado Esperado:** Sauce Labs deve exibir imagens corretas dos produtos.  
+  - Logar com **problem_user**
+  - Logar com **standard_user**
+  - Comparar imagens e preços
+- **Resultado Atual:** Sauce Labs exibe imagem de cachorro em vez do produto e os preços divergem.  
+- **Resultado Esperado:** Sauce Labs deve exibir imagens corretas dos produtos com preços iguais para todos os usuários.  
 - **Severidade:** Crítico  
 <img width="812" height="398" alt="Image" src="https://github.com/user-attachments/assets/874b0fea-4672-4802-8834-2b371109f7e0" />
 
