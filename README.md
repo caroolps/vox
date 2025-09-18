@@ -85,9 +85,9 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 | 2 | Clicar no botão "Login" sem preencher nada | Sauce Labs deve destacar os campos "username" e "password" em vermelho. |
 | 3 | Preencher apenas "username" e clicar em "Login" | Sauce Labs deve exibir alerta de obrigatoriedade no campo "password". |
 | 4 | Preencher apenas "password" e clicar em "Login" | Sauce Labs deve exibir alerta de obrigatoriedade no campo "username". |
-| 5 | Inserir credenciais inválidas e clicar em "Login" | Sauce Labs deve impedir o login e exibir mensagem de erro. |
-| 6 | Inserir "username" válido e "password" inválido | Sauce Labs deve impedir o login e exibir mensagem de erro. |
-| 7 | Inserir "username" inválido e "password" válido | Sauce Labs deve impedir o login e exibir mensagem de erro. |
+| 5 | Inserir credenciais inválidas e clicar em "Login" | Sauce Labs deve impedir o login e exibir mensagem de atenção informando que a credencial está inválida. |
+| 6 | Inserir "username" válido e "password" inválido | Sauce Labs deve impedir o login e exibir mensagem de atenção informando que a credencial está inválida. |
+| 7 | Inserir "username" inválido e "password" válido | Sauce Labs deve impedir o login e exibir mensagem de atenção informando que a credencial está inválida. |
 | 8 | Inserir credenciais válidas | Sauce Labs deve autenticar e redirecionar para a página inicial. |
 
 ---
