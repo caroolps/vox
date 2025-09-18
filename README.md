@@ -1,6 +1,6 @@
 ## 📚 Seções
-<h4 align="left"><a href="https://github.com/caroolps/QA-AS2-Group">INÍCIO</a></h4>
-<h4 align="left"><a href="https://github.com/caroolps/AUTOMATIZADO/blob/main/README.md">TESTES AUTOMATIZADOS</a></h4>
+<h4 align="left"><a href="https://github.com/caroolps/vox">PLANO DE TESTE</a></h4>
+<h4 align="left"><a href="https://github.com/caroolps/vox_bd/blob/main/README.md">TESTES BANCO DE DADOS</a></h4>
 
 ## 📋 Plano de Testes
 
