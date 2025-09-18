@@ -151,15 +151,15 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 |-------|------|--------------------|
 | 1 | Logar no portal e adicionar produtos ao carrinho | Sauce Labs deve apresentar o ícone de carrinho com contador atualizado. | 
 | 2 | Clicar no ícone de carrinho | Sauce Labs deve listar todos os produtos adicionados. | 
-| 3 | Clicar no botão "Checkout" | Sauce Labs deve redirecionar para a tela de confirmação com os campos <br>- Fist name <br>- Last name <br>- Valor <br>- Zip/Postal code <br>- Botão "Cancel" e "Continue". | 
+| 3 | Clicar no botão "Checkout" | Sauce Labs deve redirecionar para a tela de confirmação com os campos <br>- First name <br>- Last name <br>- Valor <br>- Zip/Postal code <br>- Botão "Cancel" e "Continue". | 
 | 4 | Clicar no botão "Cancel" | Sauce Labs deve retornar para a tela de produtos no carrinho. | 
-| 5 | Clicar no botão "checkout"| Sauce Labs deve redirecionar para a tela de confirmação com os campos <br>- Fist name <br>- Last name <br>- Valor <br>- Zip/Postal code <br>- Botão "Cancel" e "Continue". | 
-| 6 | Clicar no botão Ccontinue" | Sauce Labs deve apresentar os campos em vermelho indicando obrigatoriedade.| 
-| 7 | Imputar mais de 255 caracteres nos campos Firts Name, Last Name e Zip/Postal code| Sauce Labs nao deve permitir.| 
-| 8 | Limpar os campos | Sauce Labs não deve apresentar dados nos campos Firts name, Last name e Zip/Postal code.| 
-| 9 | Preencher o campo First name e clicar em continue | Sauce Labs deve indicar obrigatoriedade nos campos Last name e Zip/Postal code. | 
-| 10 | Preencher o campo Last name e clicar em continue | Sauce Labs deve indicar obrigatoriedade no campo Zip/Postal code. | 
-| 11 | Preencher o campo Last name e clicar em continue | Sauce Labs deve redirecionar o usuário para tela de pagamento e finalização de compra. | 
+| 5 | Clicar no botão "Checkout"| Sauce Labs deve redirecionar para a tela de confirmação com os campos <br>- Fist name <br>- Last name <br>- Valor <br>- Zip/Postal code <br>- Botão "Cancel" e "Continue". | 
+| 6 | Clicar no botão "Continue" | Sauce Labs deve apresentar os campos em vermelho indicando obrigatoriedade.| 
+| 7 | Imputar mais de 255 caracteres nos campos "First Name", "Last Name" e "Zip/Postal code"| Sauce Labs nao deve permitir.| 
+| 8 | Limpar os campos | Sauce Labs não deve apresentar dados nos campos "Firts name", "Last name" e "Zip/Postal code".| 
+| 9 | Preencher o campo "First name" e clicar em continue | Sauce Labs deve indicar obrigatoriedade nos campos "Last name" e "Zip/Postal code". | 
+| 10 | Preencher o campo "Last name" e clicar em continue | Sauce Labs deve indicar obrigatoriedade no campo "Zip/Postal code". | 
+| 11 | Preencher o campo "Last name" e clicar em continue | Sauce Labs deve redirecionar o usuário para tela de pagamento e finalização de compra. | 
 | 12 | Clicar no ícone de carrinho > checkout > finalizar comprar | Sauce Labs não deve permitir finalizar compra sem ter no minímo um produto no carrinho.|
 
 
@@ -171,12 +171,13 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
 | 1 | Logar e adicionar produto | Sauce Labs deve atualizar o carrinho. |
-| 2 | Prosseguir até tela de pagamento | Sauce Labs deve exibir resumo da compra. |
+| 2 | Clicar em "Checkou" e prosseguir até tela de pagamento | Sauce Labs deve exibir resumo da compra. |
 | 3 | Verificar colunas da tela | Sauce Labs deve apresentar: <br>- Quantidade <br>- Descrição <br>- Payment Info <br>- Shipping Info <br>- Price Total |
 | 4 | Clicar no nome de um produto | Sauce Labs deve exibir detalhes completos do item. |
-| 5 | Cancelar compra | Sauce Labs deve retornar à tela inicial. |
-| 6 | Confirmar preço após adicionar/remover itens | Sauce Labs deve recalcular o valor total corretamente. |
-| 7 | Clicar em "Finish" | Sauce Labs deve concluir a compra. |
+| 5 | Clicar no botão "Cancelar" | Sauce Labs deve retornar à tela inicial. |
+| 6 | Adicionar novos itens ao carrinho | Sauce Labs deve recalcular o valor total corretamente. |
+| 7 | Remover itens do carrinho | Sauce Labs deve recalcular o valor total corretamente. |
+| 8 | Clicar em "Finish" | Sauce Labs deve concluir a compra. |
 
 ---
 
