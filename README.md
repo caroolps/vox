@@ -74,8 +74,11 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 ## 5. Casos de Teste
 
 ### 01. Caso de Teste: Validação de Login
-**Requirement Traceability:** 
-**Objective:**
+
+**Rastreabilidade do requisito:**   
+**Objetivo:** 
+
+
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
 | 1 | Acessar a tela de login do portal Sauce Labs | Sauce Labs deve apresentar os campos "username", "password" e botão "Login". |
@@ -90,8 +93,8 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 ---
 
 ### 02. Caso de Teste: Validação de Login com Usuários Fornecidos
-**Requirement Traceability:** 
-**Objective:**
+**Rastreabilidade do requisito:**   
+**Objetivo:** 
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
 | 1 | Acessar a tela de login | Sauce Labs deve exibir os campos de autenticação. |
@@ -116,8 +119,8 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 ---
 
 ### 04. Caso de Teste: Seleção de Produtos
-**Requirement Traceability:** 
-**Objective:**
+**Rastreabilidade do requisito:**   
+**Objetivo:** 
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
 | 1 | Logar no portal | Sauce Labs deve exibir a listagem de produtos. |
@@ -128,8 +131,8 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 ---
 
 ### 05. Caso de Teste: Validação do Carrinho
-**Requirement Traceability:** 
-**Objective:**
+**Rastreabilidade do requisito:**   
+**Objetivo:** 
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
 | 1 | Logar no portal | Sauce Labs deve carregar a tela inicial com os produtos. |
@@ -141,8 +144,8 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 ---
 
 ### 06. Caso de Teste: Checkout e Confirmação de Compra
-**Requirement Traceability:** 
-**Objective:**
+**Rastreabilidade do requisito:**   
+**Objetivo:** 
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
 | 1 | Logar e adicionar produto ao carrinho | Sauce Labs deve exibir o carrinho com contador atualizado. |
@@ -157,8 +160,8 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 ---
 
 ### 07. Caso de Teste: Validação de Valores no Carrinho
-**Requirement Traceability:** 
-**Objective:**
+**Rastreabilidade do requisito:**   
+**Objetivo:** 
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
 | 1 | Logar e adicionar produto | Sauce Labs deve atualizar o carrinho. |
@@ -172,8 +175,8 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 ---
 
 ### 08. Caso de Teste: Logout
-**Requirement Traceability:** 
-**Objective:**
+**Rastreabilidade do requisito:**   
+**Objetivo:** 
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
 | 1 | Logar no portal | Sauce Labs deve carregar a tela inicial. |
@@ -183,8 +186,8 @@ Este plano de testes descreve os cenários e condições a serem validados no pr
 ---
 
 ### 09. Caso de Teste: Reset App State
-**Requirement Traceability:** 
-**Objective:**
+**Rastreabilidade do requisito:**   
+**Objetivo:** 
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
 | 1 | Logar e adicionar produtos ao carrinho | Sauce Labs deve atualizar o contador do carrinho. |
